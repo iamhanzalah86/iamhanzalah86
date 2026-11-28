@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-label="Pilot: iamhanzalah86"><style>
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes fly{from{transform:translateX(-34px)}to{transform:translateX(846px)}}
+@keyframes flame{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.45);opacity:.7}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.st{animation:tw 3.2s ease-in-out infinite}
+.ship{animation:fly 14s linear infinite}
+.fl{transform-box:fill-box;transform-origin:right;animation:flame .25s linear infinite}
+.cur{animation:blink 1s steps(1) infinite}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+.u{opacity:0;animation:up .7s ease-out forwards}
+@media (prefers-reduced-motion:reduce){.st,.ship,.fl,.cur,.bar,.u{animation:none;opacity:1}}
+@keyframes hit1{0%{fill:#0e2622}1.5%{fill:#0f7a68}100%{fill:#0f7a68}}
+@keyframes hit2{0%{fill:#0e2622}1.5%{fill:#14b08f}100%{fill:#14b08f}}
+@keyframes hit3{0%{fill:#0e2622}1.5%{fill:#2be0b0}100%{fill:#2be0b0}}
+@keyframes hit4{0%{fill:#0e2622}1.5%{fill:#7dffd9}100%{fill:#7dffd9}}
+</style><rect width="900" height="156" rx="16" fill="#04100e"/><rect x=".75" y=".75" width="898.5" height="154.5" rx="15.5" fill="none" stroke="#14403a" stroke-width="1.5"/><text x="28" y="40" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" font-weight="600" letter-spacing="3" fill="#6b9d95" text-anchor="start" >PILOT</text><text x="28" y="80" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="30" font-weight="700" letter-spacing="0" fill="#e6fffa" text-anchor="start" >iamhanzalah86</text><text x="28" y="106" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="13" font-weight="400" letter-spacing="0" fill="#b6e6dc" text-anchor="start" >Computer Science student at Riphah, Islamabad.</text><text x="28" y="134" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" font-weight="400" letter-spacing="0" fill="#6b9d95" text-anchor="start" >6 followers · 14 repositories · 0 stars</text><rect x="772" y="26" width="104" height="104" rx="16" fill="#f0f0f0" stroke="#2dd4bf" stroke-width="2"/><rect x="799" y="36" width="17" height="17" fill="#86d9ae"/><rect x="816" y="36" width="17" height="17" fill="#86d9ae"/><rect x="833" y="36" width="17" height="17" fill="#86d9ae"/><rect x="799" y="53" width="17" height="17" fill="#86d9ae"/><rect x="833" y="53" width="17" height="17" fill="#86d9ae"/><rect x="782" y="70" width="17" height="17" fill="#86d9ae"/><rect x="816" y="70" width="17" height="17" fill="#86d9ae"/><rect x="850" y="70" width="17" height="17" fill="#86d9ae"/><rect x="782" y="87" width="17" height="17" fill="#86d9ae"/><rect x="816" y="87" width="17" height="17" fill="#86d9ae"/><rect x="850" y="87" width="17" height="17" fill="#86d9ae"/><rect x="782" y="104" width="17" height="17" fill="#86d9ae"/><rect x="850" y="104" width="17" height="17" fill="#86d9ae"/></svg>
