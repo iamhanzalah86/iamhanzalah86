@@ -37,12 +37,12 @@ query($login:String!){
     avatarUrl(size:160)
     followers{totalCount}
     contributionsCollection{ contributionCalendar{ totalContributions weeks{ contributionDays{ date contributionCount contributionLevel } } } }
-    repositories(first:100, ownerAffiliation:OWNER, privacy:PUBLIC, isFork:false, orderBy:{field:PUSHED_AT, direction:DESC}){
+    repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false, orderBy:{field:PUSHED_AT, direction:DESC}){
       totalCount
       nodes{ name description stargazerCount languages(first:8, orderBy:{field:SIZE, direction:DESC}){ edges{ size node{ name } } } }
     }
   }
-  allPublic: user(login:$login){ repositories(privacy:PUBLIC, ownerAffiliation:OWNER){ totalCount } }
+  allPublic: user(login:$login){ repositories(privacy:PUBLIC, ownerAffiliations:OWNER){ totalCount } }
 }"""
 
 
