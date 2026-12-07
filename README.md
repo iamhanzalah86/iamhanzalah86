@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" alt="Signal Run: a ship flies my real GitHub contribution grid. 31 contributions in the last year." width="100%">
+<img src="assets/hero.svg" alt="Signal Run: a ship flies my real GitHub contribution grid. 28 contributions in the last year." width="100%">
 
 <img src="assets/pilot.svg" alt="Pilot: iamhanzalah86. 6 followers, 12 repositories, 0 stars." width="100%">
 
